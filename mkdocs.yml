@@ -1,0 +1,62 @@
+site_name: Obsidian + LazyVim 教程
+site_description: 构建个人知识库（含 LazyVim 集成、Git 同步、RAG AI 检索）
+site_url: https://zhangshengasdf.github.io/obsidian-tutorial/
+repo_url: https://github.com/zhangshengasdf/obsidian-tutorial
+repo_name: zhangshengasdf/obsidian-tutorial
+edit_uri: edit/master/
+
+exclude_docs: |
+  .omo/
+  .ruff_cache/
+  site/
+  *.pyc
+  __pycache__/
+  shared/
+  examples/
+  chroma_db/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: 切换暗色模式
+    - scheme: slate
+      primary: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: 切换亮色模式
+
+plugins:
+  - search:
+      lang: [en, ja]
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: README.md
+  - 第01章 · Obsidian 入门: 01-obsidian-basics/README.md
+  - 第02章 · 核心概念: 02-core-concepts/README.md
+  - 第03章 · 模板系统: 03-templates/README.md
+  - 第04章 · Dataview 查询: 04-dataview/README.md
+  - 第05章 · 插件生态: 05-plugins/README.md
+  - 第06章 · LazyVim 集成: 06-lazyvim-integration/README.md
+  - 第07章 · Git 同步: 07-git-sync/README.md
+  - 第08章 · 模板进阶: 08-advanced-templates/README.md
+  - 第09章 · RAG 检索: 09-rag-search/README.md
+  - 第10章 · 毕业项目: 10-capstone/README.md
