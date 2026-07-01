@@ -1,0 +1,139 @@
+# ============================================
+# Obsidian Vault .gitignore
+# 用途：Git 同步时排除本地状态文件
+# 版本：v2.0
+# 更新：2024-01-01
+# ============================================
+
+# ============================================
+# Obsidian 本地状态（每台设备不同，必须排除）
+# ============================================
+
+# 窗口布局 — 记录面板位置、大小，每台设备屏幕不同
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace-tabs.json
+
+# ============================================
+# 缓存和临时文件
+# ============================================
+
+# Obsidian 内部缓存（自动生成）
+.obsidian/cache
+.obsidian/cache.json
+
+# 回收站（临时存放删除的笔记）
+.trash/
+
+# ============================================
+# 操作系统生成的文件
+# ============================================
+
+# macOS
+.DS_Store
+.Spotlight-V100
+.Trashes
+._*
+.fseventsd
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.nfs*
+
+# ============================================
+# 编辑器 / IDE 临时文件
+# ============================================
+
+# 通用
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+
+# Vim
+Session.vim
+.netrwhist
+
+# ============================================
+# 日志和调试
+# ============================================
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Node.js（如果使用 Obsidian 插件开发）
+# ============================================
+
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# ============================================
+# 大文件（可选，取消注释以排除）
+# ============================================
+
+# 如果你的 vault 包含大量 PDF / 视频，取消以下注释
+# *.pdf
+# *.mp4
+# *.mov
+# *.zip
+# *.rar
+
+# ============================================
+# 不排除的目录（重要！）
+# ============================================
+#
+# 以下目录会被 Git 追踪（同步到所有设备）：
+#
+# .obsidian/              — 插件配置、主题、快捷键
+# .obsidian/plugins/      — 已安装插件及其配置
+# .obsidian/themes/       — 主题文件
+# .obsidian/snippets/     — CSS 自定义片段
+# templates/              — 笔记模板
+# attachments/            — 图片等附件
+# *.md                    — 所有 Markdown 笔记
+#
+# ============================================
+
+# ============================================
+# 特殊情况处理
+# ============================================
+
+# 如果你使用 Obsidian Sync（付费）+ Git，取消以下注释
+# .obsidian/plugins/obsidian-git/
+
+# 如果你使用 iCloud 同步 + Git，取消以下注释
+# .icloud
+
+# 如果你使用 Syncthing + Git，取消以下注释
+# .stfolder
+# .stversions
